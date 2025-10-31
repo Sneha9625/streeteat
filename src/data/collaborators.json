@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "name": "Rajesh Kumar",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Shorts Star (2.3M followers)",
+    "specialty": "Chole Bhature & Street Parathas",
+    "location": "Delhi - Chandni Chowk",
+    "stallName": "Kumar's Famous Chole Corner",
+    "story": "Third-generation street food vendor who went viral for his lightning-fast paratha making skills. Featured in multiple food documentaries.",
+    "qualifications": "Traditional cooking methods passed down for 60+ years",
+    "contact": {
+      "email": "rajesh.kumar@streeteats.com",
+      "instagram": "@kumar_chole_king",
+      "phone": "+91 98765 43210"
+    },
+    "rating": 4.8,
+    "yearsExperience": 25
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "photo": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Reels Celebrity (1.8M followers)",
+    "specialty": "South Indian Dosas & Idli",
+    "location": "Bangalore - Brigade Road",
+    "stallName": "Priya's Authentic South",
+    "story": "Software engineer turned food entrepreneur, revolutionizing traditional South Indian breakfast with modern presentation and organic ingredients.",
+    "qualifications": "Certified in traditional South Indian cuisine, MBA in Food Business",
+    "contact": {
+      "email": "priya.sharma@streeteats.com",
+      "instagram": "@priya_dosa_queen",
+      "phone": "+91 98765 43211"
+    },
+    "rating": 4.9,
+    "yearsExperience": 8
+  },
+  {
+    "id": 3,
+    "name": "Mohammed Ali Khan",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Viral Chef (3.1M followers)",
+    "specialty": "Hyderabadi Biryani & Kebabs",
+    "location": "Hyderabad - Old City",
+    "stallName": "Khan's Royal Biryani House",
+    "story": "Master chef specializing in authentic Hyderabadi cuisine. His biryani preparation videos have garnered millions of views worldwide.",
+    "qualifications": "Trained under royal chefs, 20+ years in Nizami cuisine",
+    "contact": {
+      "email": "ali.khan@streeteats.com",
+      "instagram": "@khan_biryani_master",
+      "phone": "+91 98765 43212"
+    },
+    "rating": 4.9,
+    "yearsExperience": 20
+  },
+  {
+    "id": 4,
+    "name": "Sunita Devi",
+    "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Food Channel (900K subscribers)",
+    "specialty": "Rajasthani Dal Baati Churma",
+    "location": "Jaipur - Pink City Market",
+    "stallName": "Sunita's Traditional Rajasthani",
+    "story": "Rural Rajasthani woman who became internet sensation with authentic village-style cooking. Preserves traditional recipes and techniques.",
+    "qualifications": "Traditional Rajasthani cooking expert, cultural heritage preserver",
+    "contact": {
+      "email": "sunita.devi@streeteats.com",
+      "instagram": "@sunita_rajasthani_food",
+      "phone": "+91 98765 43213"
+    },
+    "rating": 4.7,
+    "yearsExperience": 15
+  },
+  {
+    "id": 5,
+    "name": "David Chen",
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Food Influencer (1.2M followers)",
+    "specialty": "Indo-Chinese Fusion",
+    "location": "Mumbai - Bandra West",
+    "stallName": "Chen's Fusion Corner",
+    "story": "Chinese-Indian chef creating innovative fusion dishes that blend traditional Chinese techniques with Indian flavors and spices.",
+    "qualifications": "Culinary arts degree, specialized in Asian fusion cuisine",
+    "contact": {
+      "email": "david.chen@streeteats.com",
+      "instagram": "@chen_fusion_chef",
+      "phone": "+91 98765 43214"
+    },
+    "rating": 4.6,
+    "yearsExperience": 12
+  },
+  {
+    "id": 6,
+    "name": "Kavitha Nair",
+    "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Cooking Show Host (1.5M subscribers)",
+    "specialty": "Kerala Fish Curry & Appam",
+    "location": "Kochi - Marine Drive",
+    "stallName": "Kavitha's Kerala Kitchen",
+    "story": "Former hotel chef who started street-side stall to bring authentic Kerala flavors to the masses. Known for her aromatic spice blends.",
+    "qualifications": "Hotel management degree, expert in traditional Kerala cuisine",
+    "contact": {
+      "email": "kavitha.nair@streeteats.com",
+      "instagram": "@kavitha_kerala_spices",
+      "phone": "+91 98765 43215"
+    },
+    "rating": 4.8,
+    "yearsExperience": 18
+  },
+  {
+    "id": 7,
+    "name": "Amit Patel",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Dhokla King (2.8M followers)",
+    "specialty": "Gujarati Dhokla & Thepla",
+    "location": "Ahmedabad - Law Garden",
+    "stallName": "Patel's Gujarati Delights",
+    "story": "Young entrepreneur who modernized traditional Gujarati snacks. His colorful dhokla varieties and quick preparation videos are viral sensations.",
+    "qualifications": "Family recipe heritage, modern food presentation techniques",
+    "contact": {
+      "email": "amit.patel@streeteats.com",
+      "instagram": "@amit_dhokla_king",
+      "phone": "+91 98765 43216"
+    },
+    "rating": 4.7,
+    "yearsExperience": 10
+  },
+  {
+    "id": 8,
+    "name": "Meera Singh",
+    "photo": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Street Food Star (1.1M followers)",
+    "specialty": "Punjabi Kulcha & Lassi",
+    "location": "Amritsar - Golden Temple Area",
+    "stallName": "Meera's Amritsari Kulcha",
+    "story": "Traditional Punjabi cook who gained fame for her authentic Amritsari kulcha and rich, creamy lassi. Maintains age-old recipes.",
+    "qualifications": "Traditional Punjabi cooking expert, 22+ years experience",
+    "contact": {
+      "email": "meera.singh@streeteats.com",
+      "instagram": "@meera_kulcha_queen",
+      "phone": "+91 98765 43217"
+    },
+    "rating": 4.9,
+    "yearsExperience": 22
+  },
+  {
+    "id": 9,
+    "name": "Ravi Krishnan",
+    "photo": "https://images.unsplash.com/photo-1507038732509-a50bf3706eb0?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Tamil Food Channel (800K subscribers)",
+    "specialty": "Tamil Nadu Chettinad Cuisine",
+    "location": "Chennai - T. Nagar",
+    "stallName": "Ravi's Chettinad Express",
+    "story": "Chettinad cuisine specialist who brings authentic flavors from rural Tamil Nadu to urban Chennai. Famous for his spice knowledge.",
+    "qualifications": "Traditional Chettinad cooking methods, spice expertise",
+    "contact": {
+      "email": "ravi.krishnan@streeteats.com",
+      "instagram": "@ravi_chettinad_master",
+      "phone": "+91 98765 43218"
+    },
+    "rating": 4.8,
+    "yearsExperience": 16
+  },
+  {
+    "id": 10,
+    "name": "Fatima Begum",
+    "photo": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Mughlai Food Expert (950K followers)",
+    "specialty": "Lucknowi Kebabs & Korma",
+    "location": "Lucknow - Aminabad",
+    "stallName": "Fatima's Mughlai Delights",
+    "story": "Descendant of royal cooks, preserving authentic Awadhi and Mughlai cuisine. Her kebab preparation techniques are centuries old.",
+    "qualifications": "Royal Awadhi cuisine heritage, traditional cooking methods",
+    "contact": {
+      "email": "fatima.begum@streeteats.com",
+      "instagram": "@fatima_mughlai_heritage",
+      "phone": "+91 98765 43219"
+    },
+    "rating": 4.9,
+    "yearsExperience": 19
+  },
+  {
+    "id": 11,
+    "name": "Arjun Reddy",
+    "photo": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Andhra Food Star (1.7M followers)",
+    "specialty": "Andhra Spicy Curries & Pickles",
+    "location": "Visakhapatnam - Beach Road",
+    "stallName": "Arjun's Andhra Spice House",
+    "story": "Young chef passionate about authentic Andhra cuisine. Known for extremely spicy dishes and traditional pickle-making techniques.",
+    "qualifications": "Traditional Andhra cooking, spice cultivation knowledge",
+    "contact": {
+      "email": "arjun.reddy@streeteats.com",
+      "instagram": "@arjun_andhra_spice_king",
+      "phone": "+91 98765 43220"
+    },
+    "rating": 4.6,
+    "yearsExperience": 9
+  },
+  {
+    "id": 12,
+    "name": "Sushma Joshi",
+    "photo": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Maharashtrian Cuisine (1.3M subscribers)",
+    "specialty": "Maharashtrian Vada Pav & Misal",
+    "location": "Pune - FC Road",
+    "stallName": "Sushma's Authentic Maharashtra",
+    "story": "Street food enthusiast who perfected the art of vada pav making. Her innovative misal preparations have won multiple food competitions.",
+    "qualifications": "Traditional Maharashtrian cooking, food competition winner",
+    "contact": {
+      "email": "sushma.joshi@streeteats.com",
+      "instagram": "@sushma_vadapav_expert",
+      "phone": "+91 98765 43221"
+    },
+    "rating": 4.7,
+    "yearsExperience": 14
+  },
+  {
+    "id": 13,
+    "name": "Vikram Singh",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Himalayan Food (600K followers)",
+    "specialty": "Himachali Momos & Thukpa",
+    "location": "Shimla - Mall Road",
+    "stallName": "Vikram's Himalayan Kitchen",
+    "story": "Mountain cuisine specialist bringing authentic Himalayan flavors. His momos are stuffed with unique high-altitude herbs and vegetables.",
+    "qualifications": "Traditional Himalayan cooking, organic farming knowledge",
+    "contact": {
+      "email": "vikram.singh@streeteats.com",
+      "instagram": "@vikram_himalayan_chef",
+      "phone": "+91 98765 43222"
+    },
+    "rating": 4.5,
+    "yearsExperience": 11
+  },
+  {
+    "id": 14,
+    "name": "Geeta Sharma",
+    "photo": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Bengali Sweets Expert (1.1M subscribers)",
+    "specialty": "Bengali Rasgulla & Sandesh",
+    "location": "Kolkata - Park Street",
+    "stallName": "Geeta's Sweet Bengal",
+    "story": "Third-generation sweet maker preserving traditional Bengali sweet-making techniques. Her rasgulla recipe is a closely guarded family secret.",
+    "qualifications": "Traditional Bengali sweet making, family recipe heritage",
+    "contact": {
+      "email": "geeta.sharma@streeteats.com",
+      "instagram": "@geeta_bengali_sweets",
+      "phone": "+91 98765 43223"
+    },
+    "rating": 4.9,
+    "yearsExperience": 23
+  },
+  {
+    "id": 15,
+    "name": "Rakesh Gupta",
+    "photo": "https://images.unsplash.com/photo-1521119989659-a83eee488004?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Chaat Master (2.2M followers)",
+    "specialty": "Delhi Chaat & Golgappa",
+    "location": "Delhi - Connaught Place",
+    "stallName": "Rakesh's Chaat Corner",
+    "story": "Master of Delhi street chaat with lightning-fast preparation skills. His golgappa filling techniques are taught in culinary schools.",
+    "qualifications": "Delhi chaat expertise, street food innovation",
+    "contact": {
+      "email": "rakesh.gupta@streeteats.com",
+      "instagram": "@rakesh_chaat_master",
+      "phone": "+91 98765 43224"
+    },
+    "rating": 4.8,
+    "yearsExperience": 17
+  },
+  {
+    "id": 16,
+    "name": "Anita Desai",
+    "photo": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Goan Cuisine Star (850K followers)",
+    "specialty": "Goan Fish Curry & Bebinca",
+    "location": "Goa - Panaji Market",
+    "stallName": "Anita's Coastal Delights",
+    "story": "Coastal cuisine expert specializing in authentic Goan seafood preparations. Uses traditional clay pots and coconut-based gravies.",
+    "qualifications": "Traditional Goan cooking, seafood expertise",
+    "contact": {
+      "email": "anita.desai@streeteats.com",
+      "instagram": "@anita_goan_coastal",
+      "phone": "+91 98765 43225"
+    },
+    "rating": 4.7,
+    "yearsExperience": 13
+  },
+  {
+    "id": 17,
+    "name": "Suresh Kumar",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Bihari Cuisine (500K subscribers)",
+    "specialty": "Bihari Litti Chokha & Sattu",
+    "location": "Patna - Gandhi Maidan",
+    "stallName": "Suresh's Bihar Express",
+    "story": "Rural Bihar native bringing authentic village flavors to urban areas. His litti chokha preparation is done in traditional earthen ovens.",
+    "qualifications": "Traditional Bihari cooking, rural recipe knowledge",
+    "contact": {
+      "email": "suresh.kumar@streeteats.com",
+      "instagram": "@suresh_bihar_traditional",
+      "phone": "+91 98765 43226"
+    },
+    "rating": 4.6,
+    "yearsExperience": 12
+  },
+  {
+    "id": 18,
+    "name": "Malini Iyer",
+    "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram South Indian Filter Coffee (700K followers)",
+    "specialty": "Traditional Filter Coffee & Tiffin",
+    "location": "Chennai - Mylapore",
+    "stallName": "Malini's Coffee Culture",
+    "story": "Coffee connoisseur preserving traditional South Indian filter coffee culture. Uses heirloom coffee beans and traditional brewing methods.",
+    "qualifications": "Traditional coffee brewing, South Indian tiffin expert",
+    "contact": {
+      "email": "malini.iyer@streeteats.com",
+      "instagram": "@malini_filter_coffee",
+      "phone": "+91 98765 43227"
+    },
+    "rating": 4.8,
+    "yearsExperience": 15
+  },
+  {
+    "id": 19,
+    "name": "Jagdish Patel",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Gujarati Thali Expert (1.4M followers)",
+    "specialty": "Complete Gujarati Thali",
+    "location": "Surat - Textile Market",
+    "stallName": "Jagdish's Gujarati Ghar",
+    "story": "Traditional Gujarati thali specialist serving 15+ items in each meal. Maintains authentic flavors while ensuring nutritional balance.",
+    "qualifications": "Traditional Gujarati cuisine, nutritional cooking",
+    "contact": {
+      "email": "jagdish.patel@streeteats.com",
+      "instagram": "@jagdish_gujarati_thali",
+      "phone": "+91 98765 43228"
+    },
+    "rating": 4.9,
+    "yearsExperience": 21
+  },
+  {
+    "id": 20,
+    "name": "Pooja Singh",
+    "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Rajasthani Sweets (900K subscribers)",
+    "specialty": "Rajasthani Ghevar & Churma",
+    "location": "Jodhpur - Clock Tower Market",
+    "stallName": "Pooja's Royal Sweets",
+    "story": "Sweet-making artist specializing in intricate Rajasthani desserts. Her ghevar designs are inspired by traditional Rajasthani architecture.",
+    "qualifications": "Traditional Rajasthani sweet making, artistic food presentation",
+    "contact": {
+      "email": "pooja.singh@streeteats.com",
+      "instagram": "@pooja_rajasthani_sweets",
+      "phone": "+91 98765 43229"
+    },
+    "rating": 4.7,
+    "yearsExperience": 16
+  },
+  {
+    "id": 21,
+    "name": "Abdul Rahman",
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Kolkata Biryani King (1.6M followers)",
+    "specialty": "Kolkata Biryani & Mutton Curry",
+    "location": "Kolkata - New Market",
+    "stallName": "Rahman's Heritage Biryani",
+    "story": "Fifth-generation biryani maker preserving the unique Kolkata-style biryani with potatoes. Uses traditional dum cooking methods.",
+    "qualifications": "Family biryani recipe heritage, traditional dum cooking",
+    "contact": {
+      "email": "abdul.rahman@streeteats.com",
+      "instagram": "@rahman_kolkata_biryani",
+      "phone": "+91 98765 43230"
+    },
+    "rating": 4.9,
+    "yearsExperience": 24
+  },
+  {
+    "id": 22,
+    "name": "Lakshmi Menon",
+    "photo": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Kerala Sadya Expert (1.2M subscribers)",
+    "specialty": "Traditional Kerala Sadya",
+    "location": "Trivandrum - Palayam Market",
+    "stallName": "Lakshmi's Sadya Speciality",
+    "story": "Traditional Kerala sadya specialist serving authentic 28-course meals on banana leaves. Preserves ancient Keralian cooking traditions.",
+    "qualifications": "Traditional Kerala cuisine, festival cooking expert",
+    "contact": {
+      "email": "lakshmi.menon@streeteats.com",
+      "instagram": "@lakshmi_kerala_sadya",
+      "phone": "+91 98765 43231"
+    },
+    "rating": 4.8,
+    "yearsExperience": 18
+  },
+  {
+    "id": 23,
+    "name": "Harpreet Singh",
+    "photo": "https://images.unsplash.com/photo-1507038732509-a50bf3706eb0?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Punjabi Paratha Master (2.0M followers)",
+    "specialty": "Stuffed Punjabi Parathas",
+    "location": "Chandigarh - Sector 22",
+    "stallName": "Harpreet's Paratha Palace",
+    "story": "Paratha innovation expert creating 50+ varieties of stuffed parathas. His quick rolling and cooking techniques are viral sensations.",
+    "qualifications": "Traditional Punjabi cooking, paratha innovation",
+    "contact": {
+      "email": "harpreet.singh@streeteats.com",
+      "instagram": "@harpreet_paratha_master",
+      "phone": "+91 98765 43232"
+    },
+    "rating": 4.7,
+    "yearsExperience": 13
+  },
+  {
+    "id": 24,
+    "name": "Deepika Jain",
+    "photo": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Jain Food Specialist (600K followers)",
+    "specialty": "Pure Jain Cuisine & Sweets",
+    "location": "Mumbai - Dadar",
+    "stallName": "Deepika's Pure Jain Kitchen",
+    "story": "Expert in authentic Jain cuisine following strict dietary guidelines. Creates flavorful dishes without onion, garlic, or root vegetables.",
+    "qualifications": "Traditional Jain cooking principles, pure vegetarian expertise",
+    "contact": {
+      "email": "deepika.jain@streeteats.com",
+      "instagram": "@deepika_jain_pure_food",
+      "phone": "+91 98765 43233"
+    },
+    "rating": 4.6,
+    "yearsExperience": 11
+  },
+  {
+    "id": 25,
+    "name": "Rohit Sharma",
+    "photo": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Mumbai Street Food (1.8M subscribers)",
+    "specialty": "Mumbai Vada Pav & Bhel Puri",
+    "location": "Mumbai - Juhu Beach",
+    "stallName": "Rohit's Mumbai Express",
+    "story": "Mumbai street food specialist bringing authentic flavors to beachgoers. His quick service and quality ingredients make him a local favorite.",
+    "qualifications": "Mumbai street food expertise, quick service specialist",
+    "contact": {
+      "email": "rohit.sharma@streeteats.com",
+      "instagram": "@rohit_mumbai_street",
+      "phone": "+91 98765 43234"
+    },
+    "rating": 4.8,
+    "yearsExperience": 15
+  },
+  {
+    "id": 26,
+    "name": "Saraswati Devi",
+    "photo": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Odisha Food Culture (800K followers)",
+    "specialty": "Odia Pakhala & Temple Food",
+    "location": "Bhubaneswar - Temple Street",
+    "stallName": "Saraswati's Odisha Heritage",
+    "story": "Traditional Odia cook specializing in temple-style offerings. Her pakhala bhata preparation follows ancient Jagannath temple traditions.",
+    "qualifications": "Traditional Odia temple cooking, cultural food heritage",
+    "contact": {
+      "email": "saraswati.devi@streeteats.com",
+      "instagram": "@saraswati_odia_tradition",
+      "phone": "+91 98765 43235"
+    },
+    "rating": 4.7,
+    "yearsExperience": 19
+  },
+  {
+    "id": 27,
+    "name": "Vinod Kumar",
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Haryanvi Cuisine (450K followers)",
+    "specialty": "Haryanvi Kadhi & Bajra Roti",
+    "location": "Gurgaon - Old Market",
+    "stallName": "Vinod's Haryana Kitchen",
+    "story": "Rural Haryana native bringing authentic village cuisine to urban areas. Uses traditional clay stoves and organic ingredients.",
+    "qualifications": "Traditional Haryanvi cooking, organic farming knowledge",
+    "contact": {
+      "email": "vinod.kumar@streeteats.com",
+      "instagram": "@vinod_haryana_village",
+      "phone": "+91 98765 43236"
+    },
+    "rating": 4.5,
+    "yearsExperience": 14
+  },
+  {
+    "id": 28,
+    "name": "Kiran Reddy",
+    "photo": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Telangana Cuisine (700K subscribers)",
+    "specialty": "Telangana Sarva Pindi & Jonna Roti",
+    "location": "Warangal - Main Bazaar",
+    "stallName": "Kiran's Telangana Taste",
+    "story": "Traditional Telangana cook preserving unique regional dishes. Specializes in millet-based foods and traditional fermented preparations.",
+    "qualifications": "Traditional Telangana cooking, millet cuisine expert",
+    "contact": {
+      "email": "kiran.reddy@streeteats.com",
+      "instagram": "@kiran_telangana_millets",
+      "phone": "+91 98765 43237"
+    },
+    "rating": 4.6,
+    "yearsExperience": 12
+  },
+  {
+    "id": 29,
+    "name": "Govind Patel",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Uttarakhand Food (550K followers)",
+    "specialty": "Kumaoni Bhatt & Kafuli",
+    "location": "Dehradun - Paltan Bazaar",
+    "stallName": "Govind's Mountain Kitchen",
+    "story": "Hill cuisine specialist bringing traditional Uttarakhand flavors to the plains. Uses wild herbs and organic vegetables from the mountains.",
+    "qualifications": "Traditional Kumaoni cooking, wild herb expertise",
+    "contact": {
+      "email": "govind.patel@streeteats.com",
+      "instagram": "@govind_kumaoni_kitchen",
+      "phone": "+91 98765 43238"
+    },
+    "rating": 4.4,
+    "yearsExperience": 10
+  },
+  {
+    "id": 30,
+    "name": "Kamala Singh",
+    "photo": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Manipuri Cuisine (350K followers)",
+    "specialty": "Manipuri Eromba & Singju",
+    "location": "Imphal - Ima Keithel",
+    "stallName": "Kamala's Northeast Flavors",
+    "story": "Northeast cuisine ambassador introducing Manipuri flavors to mainland India. Uses unique fermentation techniques and local herbs.",
+    "qualifications": "Traditional Manipuri cooking, fermentation expert",
+    "contact": {
+      "email": "kamala.singh@streeteats.com",
+      "instagram": "@kamala_manipuri_authentic",
+      "phone": "+91 98765 43239"
+    },
+    "rating": 4.5,
+    "yearsExperience": 16
+  },
+  {
+    "id": 31,
+    "name": "Bhuvan Prasad",
+    "photo": "https://images.unsplash.com/photo-1507038732509-a50bf3706eb0?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Karnataka Breakfast (900K subscribers)",
+    "specialty": "Karnataka Masala Dosa & Rava Idli",
+    "location": "Mysore - Devaraja Market",
+    "stallName": "Bhuvan's Karnataka Classic",
+    "story": "Traditional Karnataka breakfast specialist known for paper-thin masala dosas and fluffy rava idlis. Maintains century-old family recipes.",
+    "qualifications": "Traditional Karnataka cooking, family recipe heritage",
+    "contact": {
+      "email": "bhuvan.prasad@streeteats.com",
+      "instagram": "@bhuvan_karnataka_dosa",
+      "phone": "+91 98765 43240"
+    },
+    "rating": 4.8,
+    "yearsExperience": 20
+  },
+  {
+    "id": 32,
+    "name": "Indira Devi",
+    "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Assamese Tea Garden (600K followers)",
+    "specialty": "Assam Tea & Traditional Snacks",
+    "location": "Guwahati - Fancy Bazaar",
+    "stallName": "Indira's Tea Garden",
+    "story": "Tea garden worker turned entrepreneur, bringing authentic Assam tea culture to urban areas. Uses traditional tea brewing methods.",
+    "qualifications": "Traditional tea plantation knowledge, Assamese snack expertise",
+    "contact": {
+      "email": "indira.devi@streeteats.com",
+      "instagram": "@indira_assam_tea_culture",
+      "phone": "+91 98765 43241"
+    },
+    "rating": 4.6,
+    "yearsExperience": 18
+  },
+  {
+    "id": 33,
+    "name": "Shankar Rao",
+    "photo": "https://images.unsplash.com/photo-1521119989659-a83eee488004?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Andhra Pickles Master (750K followers)",
+    "specialty": "Andhra Avakaya & Gongura Pickle",
+    "location": "Guntur - Spice Market",
+    "stallName": "Shankar's Pickle Paradise",
+    "story": "Traditional pickle maker using authentic Andhra techniques. His avakaya pickle is made with specially sourced Guntur chilies.",
+    "qualifications": "Traditional Andhra pickle making, spice knowledge expert",
+    "contact": {
+      "email": "shankar.rao@streeteats.com",
+      "instagram": "@shankar_andhra_pickles",
+      "phone": "+91 98765 43242"
+    },
+    "rating": 4.7,
+    "yearsExperience": 22
+  },
+  {
+    "id": 34,
+    "name": "Nirmala Kumari",
+    "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Jharkhand Tribal Food (400K subscribers)",
+    "specialty": "Tribal Handia & Forest Vegetables",
+    "location": "Ranchi - Main Road Market",
+    "stallName": "Nirmala's Tribal Kitchen",
+    "story": "Tribal cuisine expert preserving indigenous food culture. Uses wild vegetables and traditional fermentation techniques.",
+    "qualifications": "Traditional tribal cooking, wild food foraging expert",
+    "contact": {
+      "email": "nirmala.kumari@streeteats.com",
+      "instagram": "@nirmala_tribal_kitchen",
+      "phone": "+91 98765 43243"
+    },
+    "rating": 4.4,
+    "yearsExperience": 15
+  },
+  {
+    "id": 35,
+    "name": "Mohan Das",
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Chhattisgarh Cuisine (500K followers)",
+    "specialty": "Chhattisgarhi Fara & Bore Basi",
+    "location": "Raipur - Pandri Market",
+    "stallName": "Mohan's Chhattisgarh Heritage",
+    "story": "Traditional Chhattisgarhi cook bringing tribal and regional flavors to urban areas. Specializes in rice-based traditional dishes.",
+    "qualifications": "Traditional Chhattisgarhi cooking, tribal cuisine knowledge",
+    "contact": {
+      "email": "mohan.das@streeteats.com",
+      "instagram": "@mohan_chhattisgarh_tribal",
+      "phone": "+91 98765 43244"
+    },
+    "rating": 4.5,
+    "yearsExperience": 13
+  },
+  {
+    "id": 36,
+    "name": "Lata Sharma",
+    "photo": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Himachali Apple Dishes (400K followers)",
+    "specialty": "Himachali Apple-based Dishes",
+    "location": "Manali - Mall Road",
+    "stallName": "Lata's Apple Valley Kitchen",
+    "story": "Mountain cuisine expert creating innovative dishes with Himachali apples. Combines traditional cooking with modern presentation.",
+    "qualifications": "Traditional Himachali cooking, fruit-based cuisine innovation",
+    "contact": {
+      "email": "lata.sharma@streeteats.com",
+      "instagram": "@lata_himachal_apple_kitchen",
+      "phone": "+91 98765 43245"
+    },
+    "rating": 4.3,
+    "yearsExperience": 9
+  },
+  {
+    "id": 37,
+    "name": "Raman Singh",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Sikh Langar Tradition (1.0M subscribers)",
+    "specialty": "Langar-style Community Meals",
+    "location": "Amritsar - Golden Temple",
+    "stallName": "Raman's Community Kitchen",
+    "story": "Traditional langar cook serving thousands daily at Golden Temple. Brings the spirit of community dining to street food culture.",
+    "qualifications": "Traditional Sikh langar cooking, mass meal preparation",
+    "contact": {
+      "email": "raman.singh@streeteats.com",
+      "instagram": "@raman_langar_tradition",
+      "phone": "+91 98765 43246"
+    },
+    "rating": 4.9,
+    "yearsExperience": 25
+  },
+  {
+    "id": 38,
+    "name": "Pushpa Rani",
+    "photo": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Delhi Paranthe Wali Gali (1.5M followers)",
+    "specialty": "Traditional Delhi Paranthas",
+    "location": "Delhi - Paranthe Wali Gali",
+    "stallName": "Pushpa's Heritage Paranthas",
+    "story": "Fifth-generation parantha maker from famous Paranthe Wali Gali. Maintains traditional recipes and cooking methods from British era.",
+    "qualifications": "Heritage Delhi parantha making, family tradition preserver",
+    "contact": {
+      "email": "pushpa.rani@streeteats.com",
+      "instagram": "@pushpa_delhi_heritage_parantha",
+      "phone": "+91 98765 43247"
+    },
+    "rating": 4.9,
+    "yearsExperience": 28
+  },
+  {
+    "id": 39,
+    "name": "Sunil Yadav",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram UP Roadside Dhaba (800K followers)",
+    "specialty": "UP-style Roadside Dhaba Food",
+    "location": "Varanasi - GT Road",
+    "stallName": "Sunil's Highway Dhaba",
+    "story": "Traditional dhaba owner serving authentic UP cuisine to travelers. His dal-chawal and tandoor rotis are legendary among truck drivers.",
+    "qualifications": "Traditional dhaba cooking, highway food expertise",
+    "contact": {
+      "email": "sunil.yadav@streeteats.com",
+      "instagram": "@sunil_up_dhaba_highway",
+      "phone": "+91 98765 43248"
+    },
+    "rating": 4.6,
+    "yearsExperience": 19
+  },
+  {
+    "id": 40,
+    "name": "Radha Krishna",
+    "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Vrindavan Temple Food (650K subscribers)",
+    "specialty": "Krishna Bhog & Temple Prasadam",
+    "location": "Vrindavan - Temple Street",
+    "stallName": "Radha's Divine Kitchen",
+    "story": "Temple cook specializing in traditional Krishna bhog preparations. Follows ancient Vedic cooking principles and serves sattvic food.",
+    "qualifications": "Traditional temple cooking, Vedic cuisine principles",
+    "contact": {
+      "email": "radha.krishna@streeteats.com",
+      "instagram": "@radha_vrindavan_temple_food",
+      "phone": "+91 98765 43249"
+    },
+    "rating": 4.8,
+    "yearsExperience": 21
+  },
+  {
+    "id": 41,
+    "name": "Kailash Patel",
+    "photo": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Mumbai Cutting Chai (1.1M followers)",
+    "specialty": "Mumbai Cutting Chai & Bun Maska",
+    "location": "Mumbai - CST Station",
+    "stallName": "Kailash's Chai Express",
+    "story": "Mumbai chai wallah famous for perfect cutting chai and crispy bun maska. His tea-making skills are a performance art.",
+    "qualifications": "Traditional Mumbai chai culture, tea brewing expert",
+    "contact": {
+      "email": "kailash.patel@streeteats.com",
+      "instagram": "@kailash_mumbai_cutting_chai",
+      "phone": "+91 98765 43250"
+    },
+    "rating": 4.7,
+    "yearsExperience": 16
+  },
+  {
+    "id": 42,
+    "name": "Savitri Reddy",
+    "photo": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Andhra Home-style (550K followers)",
+    "specialty": "Andhra Home-style Meals",
+    "location": "Vijayawada - Besant Road",
+    "stallName": "Savitri's Andhra Home Kitchen",
+    "story": "Traditional Andhra homemaker turned street vendor. Serves complete home-style meals with authentic flavors and motherly care.",
+    "qualifications": "Traditional Andhra home cooking, family meal preparation",
+    "contact": {
+      "email": "savitri.reddy@streeteats.com",
+      "instagram": "@savitri_andhra_home_meals",
+      "phone": "+91 98765 43251"
+    },
+    "rating": 4.8,
+    "yearsExperience": 17
+  },
+  {
+    "id": 43,
+    "name": "Dinesh Kumar",
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Rajasthani Dal Baati (700K subscribers)",
+    "specialty": "Traditional Rajasthani Dal Baati",
+    "location": "Udaipur - City Palace Road",
+    "stallName": "Dinesh's Royal Rajasthani",
+    "story": "Traditional Rajasthani cook specializing in authentic dal baati churma. Uses traditional clay ovens and ghee from local farms.",
+    "qualifications": "Traditional Rajasthani cooking, clay oven expertise",
+    "contact": {
+      "email": "dinesh.kumar@streeteats.com",
+      "instagram": "@dinesh_rajasthani_dal_baati",
+      "phone": "+91 98765 43252"
+    },
+    "rating": 4.7,
+    "yearsExperience": 20
+  },
+  {
+    "id": 44,
+    "name": "Sangeeta Devi",
+    "photo": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Madhya Pradesh Poha (900K followers)",
+    "specialty": "MP-style Poha & Jalebi",
+    "location": "Indore - Sarafa Bazaar",
+    "stallName": "Sangeeta's Indori Poha",
+    "story": "Indore street food specialist famous for perfect poha-jalebi combination. Her poha preparation has been featured in food documentaries.",
+    "qualifications": "Traditional MP street food, Indori cuisine expert",
+    "contact": {
+      "email": "sangeeta.devi@streeteats.com",
+      "instagram": "@sangeeta_indori_poha_jalebi",
+      "phone": "+91 98765 43253"
+    },
+    "rating": 4.8,
+    "yearsExperience": 14
+  },
+  {
+    "id": 45,
+    "name": "Tej Singh",
+    "photo": "https://images.unsplash.com/photo-1507038732509-a50bf3706eb0?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Punjabi Truck Dhaba (600K followers)",
+    "specialty": "Punjabi Truck Dhaba Food",
+    "location": "Ludhiana - GT Road",
+    "stallName": "Tej's Truck Dhaba",
+    "story": "Former truck driver turned dhaba owner. Knows exactly what travelers want - hearty, flavorful meals that satisfy hunger and soul.",
+    "qualifications": "Traditional Punjabi dhaba cooking, traveler food expertise",
+    "contact": {
+      "email": "tej.singh@streeteats.com",
+      "instagram": "@tej_punjabi_truck_dhaba",
+      "phone": "+91 98765 43254"
+    },
+    "rating": 4.6,
+    "yearsExperience": 18
+  },
+  {
+    "id": 46,
+    "name": "Shanti Kumari",
+    "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Bihar Traditional Sweets (450K followers)",
+    "specialty": "Bihari Traditional Sweets",
+    "location": "Muzaffarpur - Lychee Market",
+    "stallName": "Shanti's Bihar Sweet House",
+    "story": "Traditional Bihari sweet maker specializing in khaja, thekua, and other regional delicacies. Uses recipes passed down through generations.",
+    "qualifications": "Traditional Bihari sweet making, regional recipe heritage",
+    "contact": {
+      "email": "shanti.kumari@streeteats.com",
+      "instagram": "@shanti_bihar_traditional_sweets",
+      "phone": "+91 98765 43255"
+    },
+    "rating": 4.5,
+    "yearsExperience": 22
+  },
+  {
+    "id": 47,
+    "name": "Narayan Das",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Varanasi Street Food (1.0M followers)",
+    "specialty": "Varanasi Kachori & Thandai",
+    "location": "Varanasi - Vishwanath Gali",
+    "stallName": "Narayan's Banaras Flavors",
+    "story": "Traditional Banarasi cook preserving ancient street food culture. His kachori and thandai recipes are centuries old.",
+    "qualifications": "Traditional Banarasi cooking, ancient recipe preservation",
+    "contact": {
+      "email": "narayan.das@streeteats.com",
+      "instagram": "@narayan_banaras_ancient_flavors",
+      "phone": "+91 98765 43256"
+    },
+    "rating": 4.8,
+    "yearsExperience": 26
+  },
+  {
+    "id": 48,
+    "name": "Urmila Sharma",
+    "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "Instagram Kashmiri Wazwan (400K followers)",
+    "specialty": "Kashmiri Wazwan Cuisine",
+    "location": "Srinagar - Lal Chowk",
+    "stallName": "Urmila's Kashmir Valley",
+    "story": "Traditional Kashmiri cook specializing in authentic Wazwan preparation. Maintains the cultural heritage of Kashmiri cuisine.",
+    "qualifications": "Traditional Kashmiri Wazwan cooking, cultural heritage preserver",
+    "contact": {
+      "email": "urmila.sharma@streeteats.com",
+      "instagram": "@urmila_kashmiri_wazwan_heritage",
+      "phone": "+91 98765 43257"
+    },
+    "rating": 4.7,
+    "yearsExperience": 19
+  },
+  {
+    "id": 49,
+    "name": "Mahesh Babu",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "YouTube Coastal Andhra Seafood (650K followers)",
+    "specialty": "Coastal Andhra Seafood",
+    "location": "Visakhapatnam - Beach Road",
+    "stallName": "Mahesh's Coastal Kitchen",
+    "story": "Fisherman turned chef specializing in fresh coastal Andhra seafood preparations. Uses traditional coastal cooking methods.",
+    "qualifications": "Traditional coastal cooking, fresh seafood expertise",
+    "contact": {
+      "email": "mahesh.babu@streeteats.com",
+      "instagram": "@mahesh_coastal_andhra_seafood",
+      "phone": "+91 98765 43258"
+    },
+    "rating": 4.6,
+    "yearsExperience": 15
+  },
+  {
+    "id": 50,
+    "name": "Gayatri Patel",
+    "photo": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=400&fit=crop&crop=face",
+    "socialFame": "TikTok Gujarati Festival Food (800K followers)",
+    "specialty": "Gujarati Festival & Seasonal Foods",
+    "location": "Vadodara - Mandvi Market",
+    "stallName": "Gayatri's Festival Kitchen",
+    "story": "Festival food specialist creating seasonal Gujarati delicacies. Celebrates Indian festivals through authentic traditional foods.",
+    "qualifications": "Traditional Gujarati festival cooking, seasonal food expertise",
+    "contact": {
+      "email": "gayatri.patel@streeteats.com",
+      "instagram": "@gayatri_gujarati_festival_foods",
+      "phone": "+91 98765 43259"
+    },
+    "rating": 4.7,
+    "yearsExperience": 16
+  }
+]
